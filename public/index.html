@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Worker Management System</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>👷 Worker Management System</h1>
+
+    <!-- ADD WORKER -->
+    <div class="section">
+      <h2>Add Worker</h2>
+      <input id="name" placeholder="Name" />
+      <input id="role" placeholder="Role" />
+      <input id="site" placeholder="Site" />
+      <input id="experience" placeholder="Experience" />
+      <input id="status" placeholder="Status (Active/Inactive)" />
+      <button onclick="addWorker()">Add</button>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="section">
+      <h2>Search Worker</h2>
+      <input id="search" placeholder="Search name / role / site" />
+      <button onclick="searchWorker()">Search</button>
+    </div>
+
+    <!-- FILTER -->
+    <div class="section">
+      <h2>Filter by Site</h2>
+      <input id="siteFilter" placeholder="Enter site" />
+      <button onclick="filterSite()">Filter</button>
+    </div>
+
+    <!-- STATS -->
+    <div class="section">
+      <h2>Stats</h2>
+      <button onclick="loadStats()">Load Stats</button>
+      <div id="stats"></div>
+    </div>
+
+    <!-- WORKERS TABLE -->
+    <div class="section">
+      <h2>Workers List</h2>
+      <button onclick="loadWorkers()">Refresh</button>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Role</th>
+            <th>Site</th>
+            <th>Experience</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="workerTable"></tbody>
+      </table>
+    </div>
+
+    <!-- IMPORTANT -->
+    <script src="script.js"></script>
+  </body>
+</html>

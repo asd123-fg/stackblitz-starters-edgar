@@ -1,0 +1,3 @@
+# stackblitz-starters-edgar
+
+[Edit in StackBlitz next generation editor ⚡️](https://stackblitz.com/~/github.com/asd123-fg/stackblitz-starters-edgar)
